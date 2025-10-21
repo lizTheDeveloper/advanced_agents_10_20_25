@@ -1,0 +1,6 @@
+mcp:
+  servers:
+    tavily:
+      command: "npx"
+      args: ["-y", "mcp-remote", "https://mcp.tavily.com/mcp/?tavilyApiKey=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"]
+    
